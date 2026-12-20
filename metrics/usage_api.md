@@ -2,9 +2,7 @@
 
 [AI use and adoption](../README.md#ai-use-and-adoption) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Billion tokens per minute | Report months | Oct 2025 – Oct 2026 |
+**Report months** · Billion tokens per minute · Oct 2025 – Oct 2026
 
 ## Method
 

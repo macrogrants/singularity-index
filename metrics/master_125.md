@@ -2,9 +2,7 @@
 
 [AI evaluations](../README.md#ai-evaluations) · [Open chart](https://singularity-index.org/?chart=master_125) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Hours | Monthly record | Feb 2019 – Apr 2026 |
+**Monthly record** · Hours · Feb 2019 – Apr 2026
 
 ## Method
 

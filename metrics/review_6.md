@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · [Open chart](https://singularity-index.org/?chart=review_6) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| US$ billion | Event dates | Mar 2019 – Nov 2026 |
+**Event dates** · US$ billion · Mar 2019 – Nov 2026
 
 ## Method
 

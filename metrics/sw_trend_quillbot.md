@@ -2,9 +2,7 @@
 
 [Web traffic and searches](../README.md#web-traffic-and-searches) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Index | Monthly | Aug 2021 – Jul 2026 |
+**Monthly** · Index · Aug 2021 – Jul 2026
 
 ## Method
 

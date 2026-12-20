@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Quarterly | Q1 2012 – Q4 2026 |
+**Quarterly** · Percent · Q1 2012 – Q4 2026
 
 ## Method
 

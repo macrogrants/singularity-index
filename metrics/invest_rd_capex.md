@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| US$ billion | Annual | 2015 – 2024 |
+**Annual** · US$ billion · 2015 – 2024
 
 ## Method
 

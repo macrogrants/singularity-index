@@ -2,9 +2,7 @@
 
 [Education](../README.md#education) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Annual · June | 1971 – 2025 |
+**Annual · June** · Percent · 1971 – 2025
 
 ## Method
 

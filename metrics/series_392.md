@@ -2,9 +2,7 @@
 
 [Health](../README.md#health) · [Open chart](https://singularity-index.org/?chart=series_392) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Authorizations | Annual | 1995 – 2025 |
+**Annual** · Authorizations · 1995 – 2025
 
 ## Method
 

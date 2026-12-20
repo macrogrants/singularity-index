@@ -2,9 +2,7 @@
 
 [AI use and adoption](../README.md#ai-use-and-adoption) · [Open chart](https://singularity-index.org/?chart=usage_gemini) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Million users | Report months | Oct 2024 – Aug 2026 |
+**Report months** · Million users · Oct 2024 – Aug 2026
 
 ## Method
 

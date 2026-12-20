@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · [Open chart](https://singularity-index.org/?chart=invest_private) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| US$ billion at an annual rate | Annual, then quarterly | 1929 – Q3 2026 |
+**Annual, then quarterly** · US$ billion at an annual rate · 1929 – Q3 2026
 
 ## Method
 

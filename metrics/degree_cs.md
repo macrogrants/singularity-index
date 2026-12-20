@@ -2,9 +2,7 @@
 
 [Education](../README.md#education) · [Open chart](https://singularity-index.org/?chart=degree_cs) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Annual · June | 1970 – 2025 |
+**Annual · June** · Percent · 1970 – 2025
 
 ## Method
 

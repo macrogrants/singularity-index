@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · [Open chart](https://singularity-index.org/?chart=null_taxprice) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Index | Monthly | Jun 1995 – Nov 2026 |
+**Monthly** · Index · Jun 1995 – Nov 2026
 
 ## Method
 

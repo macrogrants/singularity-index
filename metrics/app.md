@@ -2,9 +2,7 @@
 
 [Education](../README.md#education) · [Open chart](https://singularity-index.org/?chart=app) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Applications | Annual | 2015 – 2026 |
+**Annual** · Applications · 2015 – 2026
 
 ## Method
 

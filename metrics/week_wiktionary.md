@@ -2,9 +2,7 @@
 
 [Weekend activity](../README.md#weekend-activity) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Annual · January to November | 2016 – 2026 |
+**Annual · January to November** · Percent · 2016 – 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Media and culture](../README.md#media-and-culture) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Languages | Annual | 2020 – 2025 |
+**Annual** · Languages · 2020 – 2025
 
 ## Method
 

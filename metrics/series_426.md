@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| PWh | Annual | 1965 – 2025 |
+**Annual** · PWh · 1965 – 2025
 
 ## Method
 

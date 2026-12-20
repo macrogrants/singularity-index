@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Monthly | Jan 2003 – Nov 2026 |
+**Monthly** · Percent · Jan 2003 – Nov 2026
 
 ## Method
 

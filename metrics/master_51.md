@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · [Open chart](https://singularity-index.org/?chart=master_51) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| US$ billion per quarter | Annual, then quarterly | 2007 – Q3 2026 |
+**Annual, then quarterly** · US$ billion per quarter · 2007 – Q3 2026
 
 ## Method
 

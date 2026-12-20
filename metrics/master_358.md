@@ -2,9 +2,7 @@
 
 [AI use and adoption](../README.md#ai-use-and-adoption) · [Open chart](https://singularity-index.org/?chart=master_358) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Domains | Monthly | Jan 2014 – Sep 2026 |
+**Monthly** · Domains · Jan 2014 – Sep 2026
 
 ## Method
 

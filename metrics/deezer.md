@@ -2,9 +2,7 @@
 
 [Media and culture](../README.md#media-and-culture) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Report months | Jan 2025 – Apr 2026 |
+**Report months** · Percent · Jan 2025 – Apr 2026
 
 ## Method
 

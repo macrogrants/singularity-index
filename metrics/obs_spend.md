@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| USD per buyer | Annual · September | 2018 – 2026 |
+**Annual · September** · USD per buyer · 2018 – 2026
 
 ## Method
 

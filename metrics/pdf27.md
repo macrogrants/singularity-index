@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · [Open chart](https://singularity-index.org/?chart=pdf27) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Applications per hire | Quarterly | Q1 2021 – Q1 2026 |
+**Quarterly** · Applications per hire · Q1 2021 – Q1 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · [Open chart](https://singularity-index.org/?chart=invest_WLDinvreal) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Annual | 1970 – 2025 |
+**Annual** · Percent · 1970 – 2025
 
 ## Method
 

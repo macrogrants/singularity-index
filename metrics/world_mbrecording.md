@@ -2,9 +2,7 @@
 
 [Media and culture](../README.md#media-and-culture) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Recordings | Monthly | Jan 2016 – Nov 2026 |
+**Monthly** · Recordings · Jan 2016 – Nov 2026
 
 ## Method
 

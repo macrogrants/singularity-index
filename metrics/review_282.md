@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · [Open chart](https://singularity-index.org/?chart=review_282) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Submissions | Annual | 1993 – 2026 |
+**Annual** · Submissions · 1993 – 2026
 
 ## Method
 

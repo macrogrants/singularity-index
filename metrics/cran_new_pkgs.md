@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Packages | Monthly | Jan 1997 – Nov 2026 |
+**Monthly** · Packages · Jan 1997 – Nov 2026
 
 ## Method
 

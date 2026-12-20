@@ -2,9 +2,7 @@
 
 [Law and public services](../README.md#law-and-public-services) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Annual · January to September | 2005 – 2026 |
+**Annual · January to September** · Percent · 2005 – 2026
 
 ## Method
 

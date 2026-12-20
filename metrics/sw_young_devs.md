@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · [Open chart](https://singularity-index.org/?chart=sw_young_devs) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| People | Annual | 2003 – 2025 |
+**Annual** · People · 2003 – 2025
 
 ## Method
 

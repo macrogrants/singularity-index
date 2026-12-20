@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · [Open chart](https://singularity-index.org/?chart=obs_npm) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Billion downloads per day | Annual · January to November | 2016 – 2026 |
+**Annual · January to November** · Billion downloads per day · 2016 – 2026
 
 ## Method
 

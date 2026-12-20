@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · [Open chart](https://singularity-index.org/?chart=master_85) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| GFLOP/s per watt | Monthly record | Mar 1994 – Dec 2025 |
+**Monthly record** · GFLOP/s per watt · Mar 1994 – Dec 2025
 
 ## Method
 

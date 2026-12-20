@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · [Open chart](https://singularity-index.org/?chart=series_49) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| US$ billion | Annual | 1999 – 2025 |
+**Annual** · US$ billion · 1999 – 2025
 
 ## Method
 

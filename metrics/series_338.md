@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Registrations | Annual · fiscal year | 2021 – 2026 |
+**Annual · fiscal year** · Registrations · 2021 – 2026
 
 ## Method
 

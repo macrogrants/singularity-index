@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| People | Annual · January to September | 2003 – 2026 |
+**Annual · January to September** · People · 2003 – 2026
 
 ## Method
 

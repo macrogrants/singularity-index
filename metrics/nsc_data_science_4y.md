@@ -2,9 +2,7 @@
 
 [Education](../README.md#education) · [Open chart](https://singularity-index.org/?chart=nsc_data_science_4y) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Students | Annual · Spring | 2021 – 2026 |
+**Annual · Spring** · Students · 2021 – 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Media and culture](../README.md#media-and-culture) · [Open chart](https://singularity-index.org/?chart=steam) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Games | Annual | 2003 – 2025 |
+**Annual** · Games · 2003 – 2025
 
 ## Method
 

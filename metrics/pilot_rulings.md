@@ -2,9 +2,7 @@
 
 [Law and public services](../README.md#law-and-public-services) · [Open chart](https://singularity-index.org/?chart=pilot_rulings) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Decisions | Quarterly | Q2 2023 – Q3 2026 |
+**Quarterly** · Decisions · Q2 2023 – Q3 2026
 
 ## Method
 

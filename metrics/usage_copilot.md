@@ -2,9 +2,7 @@
 
 [AI use and adoption](../README.md#ai-use-and-adoption) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Million licenses | Report months | Jan 2026 – Jul 2026 |
+**Report months** · Million licenses · Jan 2026 – Jul 2026
 
 ## Method
 

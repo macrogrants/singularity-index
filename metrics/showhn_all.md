@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · [Open chart](https://singularity-index.org/?chart=showhn_all) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Submissions | Monthly | Mar 2009 – Nov 2026 |
+**Monthly** · Submissions · Mar 2009 – Nov 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · [Open chart](https://singularity-index.org/?chart=gh_global) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Pushes | Quarterly | Q2 2011 – Q2 2026 |
+**Quarterly** · Pushes · Q2 2011 – Q2 2026
 
 ## Method
 

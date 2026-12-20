@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| H100 equivalents | Monthly | Jan 2021 – Nov 2026 |
+**Monthly** · H100 equivalents · Jan 2021 – Nov 2026
 
 ## Method
 

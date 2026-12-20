@@ -2,9 +2,7 @@
 
 [Education](../README.md#education) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Quarterly | Q2 2014 – Q3 2026 |
+**Quarterly** · Percent · Q2 2014 – Q3 2026
 
 ## Method
 

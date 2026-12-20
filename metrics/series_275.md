@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Ratio | Quarterly | Q1 1947 – Q4 2025 |
+**Quarterly** · Ratio · Q1 1947 – Q4 2025
 
 ## Method
 

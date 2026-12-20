@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · [Open chart](https://singularity-index.org/?chart=nyfed_recentgrad_gap) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percentage points | Monthly | Jan 1990 – Sep 2026 |
+**Monthly** · Percentage points · Jan 1990 – Sep 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Media and culture](../README.md#media-and-culture) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Million works | Annual | 2012 – 2026 |
+**Annual** · Million works · 2012 – 2026
 
 ## Method
 

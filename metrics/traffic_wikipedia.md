@@ -2,9 +2,7 @@
 
 [Web traffic and searches](../README.md#web-traffic-and-searches) · [Open chart](https://singularity-index.org/?chart=traffic_wikipedia) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Views | Monthly | Jan 2008 – Nov 2026 |
+**Monthly** · Views · Jan 2008 – Nov 2026
 
 ## Method
 

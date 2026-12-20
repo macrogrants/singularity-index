@@ -2,9 +2,7 @@
 
 [Law and public services](../README.md#law-and-public-services) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Charges | Annual · fiscal year | 1997 – 2026 |
+**Annual · fiscal year** · Charges · 1997 – 2026
 
 ## Method
 

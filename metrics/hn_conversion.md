@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Monthly | Jan 2010 – Nov 2026 |
+**Monthly** · Percent · Jan 2010 – Nov 2026
 
 ## Method
 

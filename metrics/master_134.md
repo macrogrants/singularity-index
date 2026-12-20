@@ -2,9 +2,7 @@
 
 [AI evaluations](../README.md#ai-evaluations) · [Open chart](https://singularity-index.org/?chart=master_134) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Monthly record | Jun 2025 – Nov 2026 |
+**Monthly record** · Percent · Jun 2025 – Nov 2026
 
 ## Method
 

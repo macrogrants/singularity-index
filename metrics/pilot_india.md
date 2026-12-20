@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · [Open chart](https://singularity-index.org/?chart=pilot_india) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Index | Annual | 2020 – 2026 |
+**Annual** · Index · 2020 – 2026
 
 ## Method
 

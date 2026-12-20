@@ -2,9 +2,7 @@
 
 [AI use and adoption](../README.md#ai-use-and-adoption) · [Open chart](https://singularity-index.org/?chart=review_258) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Million users | Report months | Mar 2023 – Sep 2026 |
+**Report months** · Million users · Mar 2023 – Sep 2026
 
 ## Method
 

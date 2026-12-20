@@ -2,9 +2,7 @@
 
 [Law and public services](../README.md#law-and-public-services) · [Open chart](https://singularity-index.org/?chart=ui_appeal_up_rate) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Appeals per 100 | Monthly | Jan 1971 – Oct 2026 |
+**Monthly** · Appeals per 100 · Jan 1971 – Oct 2026
 
 ## Method
 

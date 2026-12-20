@@ -2,9 +2,7 @@
 
 [Law and public services](../README.md#law-and-public-services) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Visits per return | Annual · May | 2014 – 2026 |
+**Annual · May** · Visits per return · 2014 – 2026
 
 ## Method
 

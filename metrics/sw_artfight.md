@@ -2,9 +2,7 @@
 
 [Media and culture](../README.md#media-and-culture) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Entries | Annual · Event year | 2016 – 2026 |
+**Annual · Event year** · Entries · 2016 – 2026
 
 ## Method
 

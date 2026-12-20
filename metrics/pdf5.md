@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| US$ billion | Annual | 2015 – 2025 |
+**Annual** · US$ billion · 2015 – 2025
 
 ## Method
 

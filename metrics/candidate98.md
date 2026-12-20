@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · [Open chart](https://singularity-index.org/?chart=candidate98) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Records | Annual · January to November | 2022 – 2026 |
+**Annual · January to November** · Records · 2022 – 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Law and public services](../README.md#law-and-public-services) · [Open chart](https://singularity-index.org/?chart=cfpb_credit_reporting) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Complaints | Monthly | Oct 2012 – Nov 2026 |
+**Monthly** · Complaints · Oct 2012 – Nov 2026
 
 ## Method
 

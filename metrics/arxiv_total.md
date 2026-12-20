@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · [Open chart](https://singularity-index.org/?chart=arxiv_total) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Papers | Monthly | Jul 1991 – Nov 2026 |
+**Monthly** · Papers · Jul 1991 – Nov 2026
 
 ## Method
 

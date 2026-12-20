@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Index (Q1 2000 = 100) | Quarterly | Q3 1975 – Q3 2026 |
+**Quarterly** · Index (Q1 2000 = 100) · Q3 1975 – Q3 2026
 
 ## Method
 

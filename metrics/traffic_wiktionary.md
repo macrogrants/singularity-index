@@ -2,9 +2,7 @@
 
 [Web traffic and searches](../README.md#web-traffic-and-searches) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Views | Monthly | Jun 2008 – Nov 2026 |
+**Monthly** · Views · Jun 2008 – Nov 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Pushes/account | Quarterly | Q1 2020 – Q2 2026 |
+**Quarterly** · Pushes/account · Q1 2020 – Q2 2026
 
 ## Method
 

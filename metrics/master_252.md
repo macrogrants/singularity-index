@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| 1982–84 USD | Quarterly | Q1 1979 – Q3 2026 |
+**Quarterly** · 1982–84 USD · Q1 1979 – Q3 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [AI use and adoption](../README.md#ai-use-and-adoption) · [Open chart](https://singularity-index.org/?chart=pdf28) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Rides per week | Report months | May 2023 – Apr 2026 |
+**Report months** · Rides per week · May 2023 – Apr 2026
 
 ## Method
 

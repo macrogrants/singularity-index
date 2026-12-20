@@ -2,9 +2,7 @@
 
 [Health](../README.md#health) · [Open chart](https://singularity-index.org/?chart=null_uk_radiologists) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Full-time equivalents | Annual | 2009 – 2025 |
+**Annual** · Full-time equivalents · 2009 – 2025
 
 ## Method
 

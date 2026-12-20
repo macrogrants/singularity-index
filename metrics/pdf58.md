@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Downloads per 100 | Annual · January to November | 2020 – 2026 |
+**Annual · January to November** · Downloads per 100 · 2020 – 2026
 
 ## Method
 

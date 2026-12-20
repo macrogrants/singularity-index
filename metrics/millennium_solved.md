@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · [Open chart](https://singularity-index.org/?chart=millennium_solved) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Problems out of 7 | Monthly tally | May 2000 – Nov 2026 |
+**Monthly tally** · Problems out of 7 · May 2000 – Nov 2026
 
 ## Method
 

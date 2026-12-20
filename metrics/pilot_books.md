@@ -2,9 +2,7 @@
 
 [Media and culture](../README.md#media-and-culture) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Self-published per traditional title | Annual | 2022 – 2025 |
+**Annual** · Self-published per traditional title · 2022 – 2025
 
 ## Method
 

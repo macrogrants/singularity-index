@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · [Open chart](https://singularity-index.org/?chart=arxiv_cs_q) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Papers | Quarterly | Q3 1991 – Q3 2026 |
+**Quarterly** · Papers · Q3 1991 – Q3 2026
 
 ## Method
 

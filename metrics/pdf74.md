@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · [Open chart](https://singularity-index.org/?chart=pdf74) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| US$ billion at an annual rate | Monthly | Jan 2014 – Oct 2026 |
+**Monthly** · US$ billion at an annual rate · Jan 2014 – Oct 2026
 
 ## Method
 

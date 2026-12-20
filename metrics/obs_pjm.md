@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| US$ per MW-day | Delivery year | 2007/08 – 2028/29 |
+**Delivery year** · US$ per MW-day · 2007/08 – 2028/29
 
 ## Method
 

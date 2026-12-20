@@ -2,9 +2,7 @@
 
 [AI use and adoption](../README.md#ai-use-and-adoption) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Index | Monthly | Sep 2025 – Nov 2026 |
+**Monthly** · Index · Sep 2025 – Nov 2026
 
 ## Method
 

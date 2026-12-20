@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Per 100,000 | Annual | 2015 – 2025 |
+**Annual** · Per 100,000 · 2015 – 2025
 
 ## Method
 

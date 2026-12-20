@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · [Open chart](https://singularity-index.org/?chart=null_hire) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Monthly | Dec 2000 – Oct 2026 |
+**Monthly** · Percent · Dec 2000 – Oct 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · [Open chart](https://singularity-index.org/?chart=se_stackoverflow_q) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Questions | Quarterly | Q3 2008 – Q3 2026 |
+**Quarterly** · Questions · Q3 2008 – Q3 2026
 
 ## Method
 

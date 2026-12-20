@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · [Open chart](https://singularity-index.org/?chart=saas_public_growth) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Monthly | Jan 2012 – Nov 2026 |
+**Monthly** · Percent · Jan 2012 – Nov 2026
 
 ## Method
 

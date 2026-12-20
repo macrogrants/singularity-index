@@ -2,9 +2,7 @@
 
 [AI evaluations](../README.md#ai-evaluations) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Monthly record | Jun 2020 – Nov 2024 |
+**Monthly record** · Percent · Jun 2020 – Nov 2024
 
 ## Method
 

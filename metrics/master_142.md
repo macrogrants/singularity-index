@@ -2,9 +2,7 @@
 
 [AI evaluations](../README.md#ai-evaluations) · [Open chart](https://singularity-index.org/?chart=master_142) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| ECI points | Monthly | Sep 2023 – Nov 2026 |
+**Monthly** · ECI points · Sep 2023 – Nov 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Annual | 2005 – 2025 |
+**Annual** · Percent · 2005 – 2025
 
 ## Method
 

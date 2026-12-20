@@ -2,9 +2,7 @@
 
 [Education](../README.md#education) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Applicants per 100 | Annual | 2021 – 2026 |
+**Annual** · Applicants per 100 · 2021 – 2026
 
 ## Method
 

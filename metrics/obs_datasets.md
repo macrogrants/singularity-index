@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Ratio | Annual | 2017 – 2025 |
+**Annual** · Ratio · 2017 – 2025
 
 ## Method
 

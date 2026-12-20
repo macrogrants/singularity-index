@@ -2,9 +2,7 @@
 
 [Law and public services](../README.md#law-and-public-services) · [Open chart](https://singularity-index.org/?chart=series_472) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Annual | 2000 – 2025 |
+**Annual** · Percent · 2000 – 2025
 
 ## Method
 

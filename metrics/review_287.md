@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Lines | Monthly | May 2021 – Nov 2026 |
+**Monthly** · Lines · May 2021 – Nov 2026
 
 ## Method
 

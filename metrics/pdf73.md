@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Annual · January to September | 2016 – 2026 |
+**Annual · January to September** · Percent · 2016 – 2026
 
 ## Method
 

@@ -17,31 +17,31 @@ For example, suppose two matched inputs rise from 0.40 to 0.46 and fall from 0.7
 
 ## Index components
 
-The first month is the first eligible observation in this snapshot. The direction column describes the sign of each input before smoothing. The overall index can move in the opposite direction when other components outweigh it.
+The first month is the first eligible observation in this snapshot. A plus sign means higher smoothed values raise the index. A minus sign means lower values raise it. Other components can outweigh any one change.
 
-| Component | First month | Direction that raises the index |
+| Component | Start | Sign |
 | :--- | :--- | :--- |
-| [Largest estimated AI training run](metrics/master_68.md) | Jan 2019 | An increase |
-| [Estimated AI data center power capacity](metrics/review_70.md) | Jan 2021 | An increase |
-| [METR 1.1 · 50% horizon (historical)](metrics/master_125.md) | Feb 2019 | An increase |
-| [Best ARC-AGI-2 score](metrics/master_124.md) | Jul 2024 | An increase |
-| [Cost to reach 70% on GPQA](metrics/master_119.md) | Jan 2025 | A decrease |
-| [Monthly OpenRouter tokens · daily top 50 models](metrics/review_115.md) | Jan 2025 | An increase |
-| [Ramp customers paying for AI](metrics/master_269.md) | Jul 2023 | An increase |
-| [Public GitHub pushes](metrics/gh_global.md) | Mar 2020 | An increase |
-| [CVE publications](metrics/cve_published_fixedcna.md) | Jan 2019 | An increase |
-| [Hyperscaler capital spending](metrics/master_51.md) | Mar 2019 | An increase |
-| [Monthly Wikipedia views](metrics/traffic_wikipedia.md) | Jan 2019 | A decrease |
-| [Global semiconductor sales](metrics/series_84.md) | Mar 2019 | An increase |
-| [Stack Overflow questions](metrics/se_stackoverflow_q.md) | Mar 2019 | A decrease |
-| [Computer science papers on arXiv](metrics/arxiv_cs_q.md) | Mar 2019 | An increase |
-| [Nvidia data center revenue](metrics/master_64.md) | Jan 2019 | An increase |
-| [US data center construction spending](metrics/pdf74.md) | Jan 2019 | An increase |
-| [US translation industry jobs](metrics/wild-translation.md) | Jan 2019 | A decrease |
-| [Coding agent downloads · median day on npm](metrics/usage_cli.md) | Mar 2025 | An increase |
-| [SWE-bench Verified · issues resolved](metrics/master_141.md) | Nov 2024 | An increase |
-| [TSMC monthly revenue](metrics/pdf76.md) | Jan 2019 | An increase |
-| [Millennium problems with proof claims](metrics/millennium_solved.md) | Jan 2019 | An increase |
+| [Largest estimated AI training run](metrics/master_68.md) | Jan 2019 | + |
+| [Estimated AI data center power capacity](metrics/review_70.md) | Jan 2021 | + |
+| [METR 1.1 · 50% horizon (historical)](metrics/master_125.md) | Feb 2019 | + |
+| [Best ARC-AGI-2 score](metrics/master_124.md) | Jul 2024 | + |
+| [Cost to reach 70% on GPQA](metrics/master_119.md) | Jan 2025 | − |
+| [Monthly OpenRouter tokens · daily top 50 models](metrics/review_115.md) | Jan 2025 | + |
+| [Ramp customers paying for AI](metrics/master_269.md) | Jul 2023 | + |
+| [Public GitHub pushes](metrics/gh_global.md) | Mar 2020 | + |
+| [CVE publications](metrics/cve_published_fixedcna.md) | Jan 2019 | + |
+| [Hyperscaler capital spending](metrics/master_51.md) | Mar 2019 | + |
+| [Monthly Wikipedia views](metrics/traffic_wikipedia.md) | Jan 2019 | − |
+| [Global semiconductor sales](metrics/series_84.md) | Mar 2019 | + |
+| [Stack Overflow questions](metrics/se_stackoverflow_q.md) | Mar 2019 | − |
+| [Computer science papers on arXiv](metrics/arxiv_cs_q.md) | Mar 2019 | + |
+| [Nvidia data center revenue](metrics/master_64.md) | Jan 2019 | + |
+| [US data center construction spending](metrics/pdf74.md) | Jan 2019 | + |
+| [US translation industry jobs](metrics/wild-translation.md) | Jan 2019 | − |
+| [Coding agent downloads · median day on npm](metrics/usage_cli.md) | Mar 2025 | + |
+| [SWE-bench Verified · issues resolved](metrics/master_141.md) | Nov 2024 | + |
+| [TSMC monthly revenue](metrics/pdf76.md) | Jan 2019 | + |
+| [Millennium problems with proof claims](metrics/millennium_solved.md) | Jan 2019 | + |
 
 In the [overview](https://singularity-index.org/), most gray lines show a smoothed history on a 0–100 scale. Four dashed lines use reported shares for display. Ramp, ARC-AGI-2, and SWE-bench Verified show percentages. The Millennium line divides the number of problems with a recorded proof claim by seven. For the index calculation, those four series receive the same smoothing and normalization as the others. Clay prize decisions are a separate comparison.
 

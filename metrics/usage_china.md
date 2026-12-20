@@ -2,9 +2,7 @@
 
 [AI use and adoption](../README.md#ai-use-and-adoption) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Trillion tokens per day | Report months | Jan 2024 – Jun 2026 |
+**Report months** · Trillion tokens per day · Jan 2024 – Jun 2026
 
 ## Method
 

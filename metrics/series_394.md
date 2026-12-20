@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · [Open chart](https://singularity-index.org/?chart=series_394) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Annual, then quarterly | 1929 – Q3 2026 |
+**Annual, then quarterly** · Percent · 1929 – Q3 2026
 
 ## Method
 

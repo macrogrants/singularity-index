@@ -2,9 +2,7 @@
 
 [AI use and adoption](../README.md#ai-use-and-adoption) · [Open chart](https://singularity-index.org/?chart=review_265) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Quarterly | Q3 2024 – Q3 2026 |
+**Quarterly** · Percent · Q3 2024 – Q3 2026
 
 ## Method
 

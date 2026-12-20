@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · [Open chart](https://singularity-index.org/?chart=php) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Packages | Monthly | Oct 2011 – Nov 2026 |
+**Monthly** · Packages · Oct 2011 – Nov 2026
 
 ## Method
 

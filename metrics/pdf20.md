@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Billion commits | Annual · year ending in September | 2024 – 2026 |
+**Annual · year ending in September** · Billion commits · 2024 – 2026
 
 ## Method
 

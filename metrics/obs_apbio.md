@@ -2,9 +2,7 @@
 
 [Education](../README.md#education) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Per 100 Biology exams | Annual | 2012 – 2026 |
+**Annual** · Per 100 Biology exams · 2012 – 2026
 
 ## Method
 

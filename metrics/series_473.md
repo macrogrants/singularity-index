@@ -2,9 +2,7 @@
 
 [Law and public services](../README.md#law-and-public-services) · [Open chart](https://singularity-index.org/?chart=series_473) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Matches per 1,000 | Annual | 1994 – 2025 |
+**Annual** · Matches per 1,000 · 1994 – 2025
 
 ## Method
 

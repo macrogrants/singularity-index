@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| US$ per metric ton | Monthly | Jan 1970 – Nov 2026 |
+**Monthly** · US$ per metric ton · Jan 1970 – Nov 2026
 
 ## Method
 

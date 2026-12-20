@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · [Open chart](https://singularity-index.org/?chart=series_334) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percentage points | Monthly | Jan 1992 – Nov 2026 |
+**Monthly** · Percentage points · Jan 1992 – Nov 2026
 
 ## Method
 

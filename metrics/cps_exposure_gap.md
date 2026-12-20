@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · [Open chart](https://singularity-index.org/?chart=cps_exposure_gap) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percentage points | Annual · January to September | 2003 – 2026 |
+**Annual · January to September** · Percentage points · 2003 – 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Ratio | Monthly | Mar 2020 – Nov 2026 |
+**Monthly** · Ratio · Mar 2020 – Nov 2026
 
 ## Method
 

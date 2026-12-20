@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Per 1,000 | Monthly | Jun 2016 – Nov 2026 |
+**Monthly** · Per 1,000 · Jun 2016 – Nov 2026
 
 ## Method
 

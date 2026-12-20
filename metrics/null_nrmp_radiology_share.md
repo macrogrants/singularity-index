@@ -2,9 +2,7 @@
 
 [Health](../README.md#health) · [Open chart](https://singularity-index.org/?chart=null_nrmp_radiology_share) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Annual | 1987 – 2026 |
+**Annual** · Percent · 1987 – 2026
 
 ## Method
 

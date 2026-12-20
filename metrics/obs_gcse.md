@@ -2,9 +2,7 @@
 
 [Education](../README.md#education) · [Open chart](https://singularity-index.org/?chart=obs_gcse) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Entries | Annual · Summer | 2014 – 2026 |
+**Annual · Summer** · Entries · 2014 – 2026
 
 ## Method
 

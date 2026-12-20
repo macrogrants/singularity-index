@@ -2,9 +2,7 @@
 
 [Media and culture](../README.md#media-and-culture) · [Open chart](https://singularity-index.org/?chart=candidate68) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Monthly | Jan 2024 – Nov 2026 |
+**Monthly** · Percent · Jan 2024 – Nov 2026
 
 ## Method
 

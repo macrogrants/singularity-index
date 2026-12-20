@@ -2,9 +2,7 @@
 
 [AI evaluations](../README.md#ai-evaluations) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Solutions | Report months | Aug 2026 – Nov 2026 |
+**Report months** · Solutions · Aug 2026 – Nov 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · [Open chart](https://singularity-index.org/?chart=obs_buyers) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Million buyers | Annual · September | 2018 – 2026 |
+**Annual · September** · Million buyers · 2018 – 2026
 
 ## Method
 

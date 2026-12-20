@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · [Open chart](https://singularity-index.org/?chart=review_70) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| GW | Monthly | Jan 2021 – Nov 2026 |
+**Monthly** · GW · Jan 2021 – Nov 2026
 
 ## Method
 

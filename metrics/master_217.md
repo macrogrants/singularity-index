@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · [Open chart](https://singularity-index.org/?chart=master_217) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Quarterly | Q1 1948 – Q3 2026 |
+**Quarterly** · Percent · Q1 1948 – Q3 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Law and public services](../README.md#law-and-public-services) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Annual | 2012 – 2025 |
+**Annual** · Percent · 2012 – 2025
 
 ## Method
 

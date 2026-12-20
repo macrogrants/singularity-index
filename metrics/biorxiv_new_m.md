@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · [Open chart](https://singularity-index.org/?chart=biorxiv_new_m) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Preprints | Monthly | Nov 2013 – Nov 2026 |
+**Monthly** · Preprints · Nov 2013 – Nov 2026
 
 ## Method
 

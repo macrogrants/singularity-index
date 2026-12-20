@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Applications/grant | Annual | 2014 – 2025 |
+**Annual** · Applications/grant · 2014 – 2025
 
 ## Method
 

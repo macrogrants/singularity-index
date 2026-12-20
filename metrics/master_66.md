@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · [Open chart](https://singularity-index.org/?chart=master_66) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| H100 equivalents | Quarterly | Q1 2022 – Q2 2026 |
+**Quarterly** · H100 equivalents · Q1 2022 – Q2 2026
 
 ## Method
 

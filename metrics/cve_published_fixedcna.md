@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · [Open chart](https://singularity-index.org/?chart=cve_published_fixedcna) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| CVEs | Monthly | Feb 2005 – Nov 2026 |
+**Monthly** · CVEs · Feb 2005 – Nov 2026
 
 ## Method
 

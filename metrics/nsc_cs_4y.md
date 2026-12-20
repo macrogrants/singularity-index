@@ -2,9 +2,7 @@
 
 [Education](../README.md#education) · [Open chart](https://singularity-index.org/?chart=nsc_cs_4y) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Students | Annual | 2019 – 2026 |
+**Annual** · Students · 2019 – 2026
 
 ## Method
 

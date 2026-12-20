@@ -2,9 +2,7 @@
 
 [Law and public services](../README.md#law-and-public-services) · [Open chart](https://singularity-index.org/?chart=fjc_prose_share_nonprisoner) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Monthly | Nov 1998 – Sep 2026 |
+**Monthly** · Percent · Nov 1998 – Sep 2026
 
 ## Method
 

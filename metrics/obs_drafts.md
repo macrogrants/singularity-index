@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Drafts | Annual · January to November | 2008 – 2026 |
+**Annual · January to November** · Drafts · 2008 – 2026
 
 ## Method
 

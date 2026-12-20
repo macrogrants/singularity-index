@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · [Open chart](https://singularity-index.org/?chart=master_250) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Index | Monthly | Jan 2021 – Nov 2026 |
+**Monthly** · Index · Jan 2021 – Nov 2026
 
 ## Method
 

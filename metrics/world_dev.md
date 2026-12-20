@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Registrations | Monthly | Jan 2019 – Aug 2026 |
+**Monthly** · Registrations · Jan 2019 – Aug 2026
 
 ## Method
 

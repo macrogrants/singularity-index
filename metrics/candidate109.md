@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Index | Monthly | Jan 1967 – Nov 2026 |
+**Monthly** · Index · Jan 1967 – Nov 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Health](../README.md#health) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Cases per 1,000 | Annual · March | 1995 – 2025 |
+**Annual · March** · Cases per 1,000 · 1995 – 2025
 
 ## Method
 

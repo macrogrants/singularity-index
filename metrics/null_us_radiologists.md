@@ -2,9 +2,7 @@
 
 [Health](../README.md#health) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Jobs | Annual · May | 2021 – 2025 |
+**Annual · May** · Jobs · 2021 – 2025
 
 ## Method
 

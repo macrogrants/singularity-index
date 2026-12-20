@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Monthly | Jan 1939 – Nov 2026 |
+**Monthly** · Percent · Jan 1939 – Nov 2026
 
 ## Method
 

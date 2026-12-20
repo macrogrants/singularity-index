@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · [Open chart](https://singularity-index.org/?chart=master_64) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| US$ billion | Fiscal quarters | Apr 2015 – Oct 2026 |
+**Fiscal quarters** · US$ billion · Apr 2015 – Oct 2026
 
 ## Method
 

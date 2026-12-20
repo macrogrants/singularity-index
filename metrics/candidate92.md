@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| US$ per kWh | Monthly | Nov 1978 – Nov 2026 |
+**Monthly** · US$ per kWh · Nov 1978 – Nov 2026
 
 ## Method
 

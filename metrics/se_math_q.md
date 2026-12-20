@@ -2,9 +2,7 @@
 
 [Web traffic and searches](../README.md#web-traffic-and-searches) · [Open chart](https://singularity-index.org/?chart=se_math_q) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Questions | Quarterly | Q1 2010 – Q3 2026 |
+**Quarterly** · Questions · Q1 2010 – Q3 2026
 
 ## Method
 

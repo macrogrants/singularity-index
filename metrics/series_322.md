@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · [Open chart](https://singularity-index.org/?chart=series_322) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Openings | Monthly | Dec 2000 – Oct 2026 |
+**Monthly** · Openings · Dec 2000 – Oct 2026
 
 ## Method
 

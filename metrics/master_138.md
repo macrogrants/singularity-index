@@ -2,9 +2,7 @@
 
 [AI evaluations](../README.md#ai-evaluations) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Simulated US dollars | Monthly record | Jun 2025 – Nov 2026 |
+**Monthly record** · Simulated US dollars · Jun 2025 – Nov 2026
 
 ## Method
 

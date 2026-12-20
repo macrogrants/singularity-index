@@ -2,9 +2,7 @@
 
 [AI use and adoption](../README.md#ai-use-and-adoption) · [Open chart](https://singularity-index.org/?chart=review_115) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Trillion tokens | Monthly | Jan 2025 – Nov 2026 |
+**Monthly** · Trillion tokens · Jan 2025 – Nov 2026
 
 ## Method
 

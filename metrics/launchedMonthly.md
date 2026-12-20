@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · [Open chart](https://singularity-index.org/?chart=launchedMonthly) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Apps | Monthly | Feb 2019 – Nov 2026 |
+**Monthly** · Apps · Feb 2019 – Nov 2026
 
 ## Method
 

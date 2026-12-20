@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · [Open chart](https://singularity-index.org/?chart=usage_cli) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Downloads per day | Monthly | Mar 2025 – Nov 2026 |
+**Monthly** · Downloads per day · Mar 2025 – Nov 2026
 
 ## Method
 

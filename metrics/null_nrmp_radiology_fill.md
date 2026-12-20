@@ -2,9 +2,7 @@
 
 [Health](../README.md#health) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Annual | 1987 – 2026 |
+**Annual** · Percent · 1987 – 2026
 
 ## Method
 

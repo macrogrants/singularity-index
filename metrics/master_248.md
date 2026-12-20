@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · [Open chart](https://singularity-index.org/?chart=master_248) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Annual, then monthly | 1940 – Nov 2026 |
+**Annual, then monthly** · Percent · 1940 – Nov 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Jobs and pay](../README.md#jobs-and-pay) · [Open chart](https://singularity-index.org/?chart=null_week) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Hours | Monthly | Mar 2006 – Nov 2026 |
+**Monthly** · Hours · Mar 2006 – Nov 2026
 
 ## Method
 

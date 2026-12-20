@@ -2,9 +2,7 @@
 
 [Law and public services](../README.md#law-and-public-services) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Complaints | Monthly | Dec 2011 – Nov 2026 |
+**Monthly** · Complaints · Dec 2011 – Nov 2026
 
 ## Method
 

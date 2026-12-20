@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · [Open chart](https://singularity-index.org/?chart=master_68) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| YottaFLOP | Monthly record | Jul 1950 – Nov 2026 |
+**Monthly record** · YottaFLOP · Jul 1950 – Nov 2026
 
 ## Method
 

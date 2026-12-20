@@ -2,9 +2,7 @@
 
 [AI evaluations](../README.md#ai-evaluations) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Points | Quarterly | Q3 2024 – Q3 2026 |
+**Quarterly** · Points · Q3 2024 – Q3 2026
 
 ## Method
 

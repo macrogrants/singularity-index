@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · [Open chart](https://singularity-index.org/?chart=pdf76) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| NT$ billion | Monthly | Jan 1999 – Nov 2026 |
+**Monthly** · NT$ billion · Jan 1999 – Nov 2026
 
 ## Method
 

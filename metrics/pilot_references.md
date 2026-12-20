@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Per 10,000 | Annual | 2023 – 2026 |
+**Annual** · Per 10,000 · 2023 – 2026
 
 ## Method
 

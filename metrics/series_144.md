@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| 2025 USD/W | Annual | 2010 – 2025 |
+**Annual** · 2025 USD/W · 2010 – 2025
 
 ## Method
 

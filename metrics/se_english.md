@@ -2,9 +2,7 @@
 
 [Web traffic and searches](../README.md#web-traffic-and-searches) · [Open chart](https://singularity-index.org/?chart=se_english) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Questions | Annual · January to September | 2010 – 2026 |
+**Annual · January to September** · Questions · 2010 – 2026
 
 ## Method
 

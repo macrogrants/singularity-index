@@ -2,9 +2,7 @@
 
 [Law and public services](../README.md#law-and-public-services) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Complaints | Annual · fiscal year | 1997 – 2025 |
+**Annual · fiscal year** · Complaints · 1997 – 2025
 
 ## Method
 

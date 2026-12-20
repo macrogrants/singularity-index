@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · [Open chart](https://singularity-index.org/?chart=sf_value_multiple) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Ratio | Monthly | Mar 2000 – Nov 2026 |
+**Monthly** · Ratio · Mar 2000 – Nov 2026
 
 ## Method
 

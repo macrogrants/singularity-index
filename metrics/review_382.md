@@ -2,9 +2,7 @@
 
 [Research and publishing](../README.md#research-and-publishing) · [Open chart](https://singularity-index.org/?chart=review_382) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Matches per 10,000 | Annual | 1975 – 2025 |
+**Annual** · Matches per 10,000 · 1975 – 2025
 
 ## Method
 

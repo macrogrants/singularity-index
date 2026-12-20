@@ -2,9 +2,7 @@
 
 [AI evaluations](../README.md#ai-evaluations) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| ECI points | Monthly | Mar 2023 – Nov 2026 |
+**Monthly** · ECI points · Mar 2023 – Nov 2026
 
 ## Method
 

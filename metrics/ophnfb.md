@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · [Open chart](https://singularity-index.org/?chart=ophnfb) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Index | Quarterly | Q1 1947 – Q3 2026 |
+**Quarterly** · Index · Q1 1947 – Q3 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Education](../README.md#education) · [Open chart](https://singularity-index.org/?chart=degree_assoc) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Degrees | Annual · June | 1986 – 2025 |
+**Annual · June** · Degrees · 1986 – 2025
 
 ## Method
 

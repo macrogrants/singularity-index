@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · [Open chart](https://singularity-index.org/?chart=review_3) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| US$ billion at an annual rate | Report months | Oct 2023 – Nov 2026 |
+**Report months** · US$ billion at an annual rate · Oct 2023 – Nov 2026
 
 ## Method
 

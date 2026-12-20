@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · [Open chart](https://singularity-index.org/?chart=series_84) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| US$ billion | Quarterly | Q1 1986 – Q3 2026 |
+**Quarterly** · US$ billion · Q1 1986 – Q3 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [AI evaluations](../README.md#ai-evaluations) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Points | Monthly record | Apr 2025 – Jul 2026 |
+**Monthly record** · Points · Apr 2025 – Jul 2026
 
 ## Method
 

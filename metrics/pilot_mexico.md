@@ -2,9 +2,7 @@
 
 [Economy and markets](../README.md#economy-and-markets) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Dollars per dollar | Annual | 2015 – 2025 |
+**Annual** · Dollars per dollar · 2015 – 2025
 
 ## Method
 

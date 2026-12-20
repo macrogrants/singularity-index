@@ -2,9 +2,7 @@
 
 [Computing and energy](../README.md#computing-and-energy) · [Open chart](https://singularity-index.org/?chart=master_119) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| US$ per 1,000 attempts | Monthly record | Jan 2025 – Aug 2026 |
+**Monthly record** · US$ per 1,000 attempts · Jan 2025 – Aug 2026
 
 ## Method
 

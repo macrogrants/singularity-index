@@ -2,9 +2,7 @@
 
 [Law and public services](../README.md#law-and-public-services) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Per 1,000 complaints | Quarterly | Q1 2013 – Q3 2026 |
+**Quarterly** · Per 1,000 complaints · Q1 2013 – Q3 2026
 
 ## Method
 

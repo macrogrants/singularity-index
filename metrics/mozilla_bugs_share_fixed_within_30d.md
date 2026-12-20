@@ -2,9 +2,7 @@
 
 [Software development](../README.md#software-development) · [Open chart](https://singularity-index.org/?chart=mozilla_bugs_share_fixed_within_30d) · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Monthly | Jan 2000 – Oct 2026 |
+**Monthly** · Percent · Jan 2000 – Oct 2026
 
 ## Method
 

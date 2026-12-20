@@ -2,9 +2,7 @@
 
 [Education](../README.md#education) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Points | Annual · July | 2016 – 2026 |
+**Annual · July** · Points · 2016 – 2026
 
 ## Method
 

@@ -2,9 +2,7 @@
 
 [Law and public services](../README.md#law-and-public-services) · Reviewed only · [Suggest a correction](../CONTRIBUTING.md#correct-a-metric)
 
-| Unit | Reporting period | Source coverage |
-| :--- | :--- | :--- |
-| Percent | Quarterly | Q1 2011 – Q2 2026 |
+**Quarterly** · Percent · Q1 2011 – Q2 2026
 
 ## Method
 
