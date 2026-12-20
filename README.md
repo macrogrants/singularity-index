@@ -553,4 +553,4 @@ These comparisons are in the public review and have no live chart.
 
 ## Contributing
 
-Found a better source or a missing measure? [Send a pull request](CONTRIBUTING.md) with the definition, a public source, a worked example, and a caveat. One Markdown file is enough. You can also [open an issue](https://github.com/0hq/singularity-index/issues/new) to discuss an idea.
+Found a better source or a missing measure? [Send a pull request](CONTRIBUTING.md) with the definition, a public source, a worked example, and a caveat. One Markdown file is enough. You can also [open an issue](https://github.com/macrogrants/singularity-index/issues/new) to discuss an idea.
